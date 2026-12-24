@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b10"><meta name="description" content="OpenKit — a free collection of browser-based developer, image, and text utilities.">
+  <title>OpenKit — Useful tools, in one place</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="OpenKit home"><span class="brand-mark">o</span><span>open<span class="brand-light">kit</span></span><span class="version">BETA</span></a>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-link active" data-view="home"><span>⌂</span> Overview</button>
+      <div class="side-label">TOOLBOX</div>
+      <div id="side-categories"></div>
+      <div class="sidebar-bottom"><div class="open-source"><span class="status-dot"></span><div><b>Open source</b><small>Free. No account needed.</small></div></div><a href="https://github.com/larquee/openkit" target="_blank" rel="noreferrer" class="github-link">↗ View on GitHub</a></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="mobile-menu" id="menu-toggle" aria-label="Toggle menu">☰</button><div class="breadcrumbs"><span>OpenKit</span><span class="crumb-sep">/</span><b id="crumb-current">Overview</b></div><div class="top-actions"><span class="privacy-pill"><i></i> Runs in your browser</span><a class="icon-button" href="https://github.com/larquee/openkit" target="_blank" rel="noreferrer" aria-label="GitHub">⌘</a></div></header>
+      <section class="page" id="home-view">
+        <div class="hero"><div class="eyebrow"><span class="eyebrow-line"></span> THE EVERYDAY TOOLBOX</div><h1>Less searching.<br><span>More making.</span></h1><p>A collection of small, useful tools for developers and creators. All in one place, free to use.</p><div class="search-wrap"><span>⌕</span><input id="tool-search" type="search" placeholder="Search  tools..." autocomplete="off"><kbd>⌘ K</kbd></div><div class="hero-meta"><span><b id="tool-count">12</b> tools available</span><span>·</span><span>No sign-up required</span></div></div>
+        <div class="section-heading"><div><div class="eyebrow">YOUR TOOLBOX</div><h2>Explore tools</h2></div><span class="section-note">Pick something and get to work.</span></div>
+        <div id="tool-groups"></div>
+        <footer>Built for the web. <a href="https://github.com/larquee/openkit" target="_blank" rel="noreferrer">Open source on GitHub ↗</a></footer>
+      </section>
+      <section class="page tool-page hidden" id="tool-view"><button class="back-link" id="back-home">← All tools</button><div class="tool-heading"><div><div class="eyebrow" id="tool-category">TOOL</div><h1 id="tool-title">Tool title</h1><p id="tool-description"></p></div><span class="local-tag"><i></i> Local processing</span></div><div class="tool-workspace" id="tool-workspace"></div><div class="tool-tip" id="tool-tip"></div></section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="assets/js/tools.js"></script><script src="assets/js/app.js"></script>
+</body></html>
